@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten Cent Hero | Every can counts</title>
+<meta name="description" content="Ten Cent Hero is a recycling business run by Kalev, a 10-year-old on the Sunshine Coast. Every can and bottle in his bins helps Feed the Hungry, Rhythm Initiative and his own first business fund.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#17324D; --navy-dark:#0E2236; --yellow:#FFC93C; --green:#1F7A44;
+    --green-light:#8FD3A8; --red:#E8553D; --cream:#FFF8E6; --ink:#1B2430;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:18px}
+  a{color:var(--green)} a:hover{color:var(--navy)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .display{font-family:Bangers,Impact,sans-serif;letter-spacing:2px;font-weight:400;line-height:1}
+  h2.display{font-size:clamp(40px,7vw,60px);color:var(--navy);margin:0 0 16px}
+  section{padding:72px 0}
+
+  /* Header */
+  header{background:var(--navy);color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1040px;margin:0 auto;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Bangers,Impact,sans-serif;font-size:30px;letter-spacing:2px}
+  .brand:hover{color:var(--yellow)}
+  .nav ul{list-style:none;display:flex;gap:20px;margin:0;padding:0;flex-wrap:wrap}
+  .nav ul a{color:#fff;text-decoration:none;font-weight:800}
+  .nav ul a:hover{color:var(--yellow)}
+
+  /* Hero */
+  .hero{background:var(--navy);color:#fff;padding:24px 0 80px}
+  .hero-grid{display:flex;flex-wrap:wrap;align-items:center;gap:32px}
+  .hero-text{flex:1 1 380px}
+  .hero-art{flex:1 1 320px;display:flex;justify-content:center}
+  .hero h1{font-size:clamp(64px,12vw,120px);color:var(--yellow);margin:0}
+  .hero .tag{font-family:Bangers,Impact,sans-serif;font-size:clamp(28px,4vw,40px);letter-spacing:2px;color:#fff;margin:4px 0 20px}
+  .hero p{font-size:20px;max-width:520px;margin:0 0 28px}
+  .btn{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;text-decoration:none;padding:14px 26px;border-radius:999px;border:3px solid var(--yellow);min-height:44px}
+  .btn:hover{background:#fff;border-color:#fff;color:var(--navy)}
+  .btn.ghost{background:transparent;color:#fff;border-color:#fff;margin-left:8px}
+  .btn.ghost:hover{background:#fff;color:var(--navy)}
+
+  /* Story */
+  .story{background:var(--cream)}
+  .story p{max-width:720px}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:32px}
+  .step{background:#fff;border:3px solid var(--navy);border-radius:20px;padding:24px}
+  .step .num{font-family:Bangers,Impact,sans-serif;font-size:48px;color:var(--red);line-height:1}
+  .step h3{margin:8px 0;font-size:22px;color:var(--navy)}
+  .step p{margin:0}
+
+  /* Split + counter */
+  .money{background:var(--navy);color:#fff}
+  .money h2.display{color:var(--yellow)}
+  .bar{display:flex;height:56px;border-radius:14px;overflow:hidden;margin:28px 0 12px;border:3px solid #fff}
+  .bar div{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+  .bar .k{flex:50;background:var(--yellow);color:var(--navy)}
+  .bar .f{flex:25;background:var(--green-light);color:var(--navy)}
+  .bar .r{flex:25;background:#fff;color:var(--navy)}
+  .legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:48px}
+  .legend p{margin:0}
+  .counter{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+  .stat{background:var(--navy-dark);border-radius:20px;padding:24px;text-align:center}
+  .stat .big{font-family:Bangers,Impact,sans-serif;font-size:clamp(48px,8vw,72px);color:var(--yellow);line-height:1;letter-spacing:2px}
+  .stat .label{font-weight:800;margin-top:8px}
+  .updated{margin-top:16px;font-size:15px;color:#D7E1EA}
+
+  /* Charities */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:32px}
+  .card{border:3px solid var(--navy);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px}
+  .card h3{margin:0;font-size:26px;color:var(--navy)}
+  .card .share{font-weight:800;color:var(--green)}
+  .card p{margin:0}
+  .card a.btn{align-self:flex-start;margin-top:auto;background:var(--navy);color:#fff;border-color:var(--navy)}
+  .card a.btn:hover{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+
+  /* Bins + business */
+  .bins{background:var(--cream)}
+  .bin-list{list-style:none;padding:0;margin:24px 0 0}
+  .bin-list li{background:#fff;border-left:0;border-radius:16px;padding:18px 22px;border:3px dashed var(--navy);font-weight:700}
+  .business{background:var(--yellow)}
+  .business h2.display{color:var(--navy)}
+  .business ul{padding-left:22px}
+  .business .btn{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .business .btn:hover{background:#fff;color:var(--navy);border-color:#fff}
+
+  footer{background:var(--navy-dark);color:#D7E1EA;padding:40px 0;font-size:15px}
+  footer a{color:var(--yellow)}
+  footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top">Ten Cent Hero</a>
+    <ul>
+      <li><a href="#story">Story</a></li>
+      <li><a href="#money">The money</a></li>
+      <li><a href="#charities">Charities</a></li>
+      <li><a href="#business">Get a bin</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1 class="display">Ten Cent Hero</h1>
+        <div class="tag">Every can counts</div>
+        <p>Every can and bottle you drop in a Ten Cent Hero bin is worth 10 cents. Kalev collects them, returns them, and shares the money with two local charities.</p>
+        <a class="btn" href="#story">Read the story</a>
+        <a class="btn ghost" href="#business">Get a bin</a>
+      </div>
+      <div class="hero-art">
+        <svg width="380" height="320" viewBox="0 0 380 320" role="img" aria-label="Ten Cent Hero logo: a caped can hero beside a caped bottle sidekick" style="max-width:100%;height:auto">
+          <g transform="translate(-20 0)">
+            <path d="M118 92 C60 140 40 230 28 296 L76 276 L118 298 L160 274 L202 298 L244 276 L292 296 C280 230 260 140 202 92 Z" fill="#E8553D"/>
+            <rect x="110" y="72" width="100" height="200" rx="16" fill="#C9D3DC" stroke="#0E2236" stroke-width="6"/>
+            <ellipse cx="160" cy="76" rx="50" ry="10" fill="#E6ECF1" stroke="#0E2236" stroke-width="6"/>
+            <rect x="148" y="62" width="24" height="10" rx="5" fill="none" stroke="#E6ECF1" stroke-width="4"/>
+            <rect x="102" y="106" width="116" height="32" rx="16" fill="#0E2236"/>
+            <ellipse cx="140" cy="122" rx="12" ry="8" fill="#fff"/>
+            <ellipse cx="180" cy="122" rx="12" ry="8" fill="#fff"/>
+            <circle cx="143" cy="123" r="4" fill="#17324D"/>
+            <circle cx="183" cy="123" r="4" fill="#17324D"/>
+            <path d="M146 152 Q160 164 174 152" fill="none" stroke="#17324D" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="160" cy="216" r="38" fill="#FFC93C" stroke="#17324D" stroke-width="5"/>
+            <g transform="translate(160 216) scale(0.36)" fill="#1F7A44">
+              <g><path d="M18.12 -67.61 A70 70 0 0 1 69.73 6.10" fill="none" stroke="#1F7A44" stroke-width="20" stroke-linecap="round"/><polygon points="89.66,7.84 49.81,4.36 63.44,29.58"/></g>
+              <g transform="rotate(120)"><path d="M18.12 -67.61 A70 70 0 0 1 69.73 6.10" fill="none" stroke="#1F7A44" stroke-width="20" stroke-linecap="round"/><polygon points="89.66,7.84 49.81,4.36 63.44,29.58"/></g>
+              <g transform="rotate(240)"><path d="M18.12 -67.61 A70 70 0 0 1 69.73 6.10" fill="none" stroke="#1F7A44" stroke-width="20" stroke-linecap="round"/><polygon points="89.66,7.84 49.81,4.36 63.44,29.58"/></g>
+            </g>
+          </g>
+          <path d="M258 168 C236 205 228 245 222 290 L250 280 L278 292 L306 280 L334 290 C328 245 320 205 298 168 Z" fill="#FFC93C" stroke="#0E2236" stroke-width="3"/>
+          <rect x="268" y="112" width="24" height="50" rx="6" fill="#8FD3A8" stroke="#0E2236" stroke-width="5"/>
+          <rect x="265" y="100" width="30" height="14" rx="4" fill="#E8553D" stroke="#0E2236" stroke-width="4"/>
+          <rect x="250" y="150" width="60" height="130" rx="18" fill="#8FD3A8" stroke="#0E2236" stroke-width="5"/>
+          <rect x="246" y="180" width="68" height="22" rx="11" fill="#0E2236"/>
+          <ellipse cx="268" cy="191" rx="8" ry="5" fill="#fff"/>
+          <ellipse cx="292" cy="191" rx="8" ry="5" fill="#fff"/>
+          <circle cx="266" cy="192" r="2.5" fill="#17324D"/>
+          <circle cx="290" cy="192" r="2.5" fill="#17324D"/>
+          <path d="M272 214 Q280 222 288 214" fill="none" stroke="#17324D" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="280" cy="248" r="17" fill="#FFC93C" stroke="#0E2236" stroke-width="4"/>
+          <text x="280" y="254" text-anchor="middle" font-family="Bangers, Impact, sans-serif" font-size="16" fill="#17324D">10¢</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap">
+      <h2 class="display">The story</h2>
+      <p>Hi, I'm Kalev. I'm 10 and I live on the Sunshine Coast.</p>
+      <p>Lots of cafes and shops sell cans and bottles of drink, but they don't have a recycling bin for customers. So those cans go in the rubbish, and the 10 cent refund goes with them.</p>
+      <p>I started Ten Cent Hero to fix that. I put a bright yellow bin where people buy drinks. My dad and I swap it for an empty one each week, sort the containers, and take them to Containers for Change. Every container is worth 10 cents.</p>
+      <p>Half of the money goes into my first business fund and education fund. The other half goes to two charities that help people who need it.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>You drop it in</h3>
+          <p>Finish your drink, then pop the empty can or bottle in the yellow Ten Cent Hero bin. Please don't crush it.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Kalev collects</h3>
+          <p>We swap the full bin for an empty one, so the business never has to empty it.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>10c does good</h3>
+          <p>We return every eligible container and split the refunds between Kalev's fund and the two charities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="money" id="money">
+    <div class="wrap">
+      <h2 class="display">Where the money goes</h2>
+      <div class="bar" aria-hidden="true">
+        <div class="k">50%</div>
+        <div class="f">25%</div>
+        <div class="r">25%</div>
+      </div>
+      <div class="legend">
+        <p><strong>50% Kalev's fund:</strong> his first business fund and education fund.</p>
+        <p><strong>25% Feed the Hungry:</strong> meals for children and families around the world.</p>
+        <p><strong>25% Rhythm Initiative:</strong> helping families right here on the Sunshine Coast.</p>
+      </div>
+
+      <h2 class="display">So far</h2>
+      <div class="counter">
+        <div class="stat"><div class="big" id="c-containers">0</div><div class="label">containers collected</div></div>
+        <div class="stat"><div class="big" id="c-total">$0.00</div><div class="label">raised in total</div></div>
+        <div class="stat"><div class="big" id="c-charity">$0.00</div><div class="label">to charity</div></div>
+      </div>
+      <p class="updated">Last updated: <span id="c-updated"></span></p>
+    </div>
+  </section>
+
+  <section id="charities">
+    <div class="wrap">
+      <h2 class="display">The charities</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Feed the Hungry</h3>
+          <div class="share">25% of every refund</div>
+          <p>Feed the Hungry gets food and supplies to children and families in more than 90 countries. Their program feeds hundreds of thousands of children every day.</p>
+          <a class="btn" href="https://feedthehungry.org.au" target="_blank" rel="noopener">Visit Feed the Hungry</a>
+        </article>
+        <article class="card">
+          <h3>Rhythm Initiative</h3>
+          <div class="share">25% of every refund</div>
+          <p>Rhythm Initiative is a community charity based in Aura on the Sunshine Coast. They run Christmas hampers through Parcels of Peace, a cafe job program, a school breakfast club and community chaplaincy.</p>
+          <a class="btn" href="https://rhythm.au/initiative/" target="_blank" rel="noopener">Visit Rhythm Initiative</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bins" id="bins">
+    <div class="wrap">
+      <h2 class="display">Find a bin</h2>
+      <p>Look for the bright yellow bin with the caped can on the side.</p>
+      <ul class="bin-list">
+        <li>Our first bin is coming soon. Could it be at your business?</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="business" id="business">
+    <div class="wrap">
+      <h2 class="display">Sell drinks? Get a free bin</h2>
+      <p>If your customers buy cans and bottles but you don't have a recycling bin for them, Kalev would love to put one at your place.</p>
+      <ul>
+        <li>A clean 240L bin with a liner and a lid, and a sign explaining the cause</li>
+        <li>Regular swaps, more often in summer so it never gets smelly</li>
+        <li>No cost, and nothing for you to empty or sort</li>
+      </ul>
+      <a class="btn" href="mailto:hello@tencenthero.com.au?subject=Ten%20Cent%20Hero%20bin">Email Kalev</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Ten Cent Hero is a small business run by Kalev, with help from his dad. It is not a registered charity: the charities' shares come from container refunds.</p>
+    <p>Containers are returned through Queensland's <a href="https://www.containersforchange.com.au" target="_blank" rel="noopener">Containers for Change</a> scheme. Ten Cent Hero is not part of or endorsed by Containers for Change.</p>
+  </div>
+</footer>
+
+<script>
+  // Update these two lines each week, then commit the change.
+  const CONTAINERS_COLLECTED = 0;
+  const LAST_UPDATED = "2 December 2026";
+
+  (function () {
+    const total = CONTAINERS_COLLECTED * 0.10;
+    const fmt = (n) => "$" + n.toLocaleString("en-AU", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    document.getElementById("c-containers").textContent = CONTAINERS_COLLECTED.toLocaleString("en-AU");
+    document.getElementById("c-total").textContent = fmt(total);
+    document.getElementById("c-charity").textContent = fmt(total * 0.5);
+    document.getElementById("c-updated").textContent = LAST_UPDATED;
+  })();
+</script>
+</body>
+</html>
